@@ -1,0 +1,7 @@
+# Visual Studio build outputs and intermediate files
+/VSfile/**/[Dd]ebug/
+/VSfile/**/[Rr]elease/
+
+# Local Visual Studio settings
+.vs/
+*.vcxproj.user
